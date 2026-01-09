@@ -37,7 +37,7 @@ A **desktop application** for data analysis, visualization, and machine learning
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/Sagnik-Bhattacharya/ml-model-maker.git
+git clone https://github.com/Sagnik-Bhattacharya/ML-Model-Maker.git
 cd ml-model-maker
 ```
 
